@@ -28,8 +28,6 @@ stock-data-analysis-dashboard/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── images/
-│   └── (add dashboard screenshots here)
 └── notebooks/
     └── stock-data-analysis-dashboard.ipynb
 ```
